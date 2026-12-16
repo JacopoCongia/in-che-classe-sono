@@ -687,6 +687,52 @@
       ]
     },
     {
+      "id": "colombo",
+      "cognome": "Colombo",
+      "materiaDefault": "Chimica Analitica e Strumentale",
+      "lezioni": [
+        {
+          "CLASSI": ["5ACS"],
+          "GIORNO": "Lunedì",
+          "ORA_INIZIO": "20:00",
+          "ORA_FINE": "21:50"
+        },
+        {
+          "CLASSI": ["3ACS"],
+          "GIORNO": "Martedì",
+          "ORA_INIZIO": "20:50",
+          "ORA_FINE": "21:50",
+          "MATERIA": "Tecnologie Chimiche Industriali"
+        },
+        {
+          "CLASSI": ["5ACS"],
+          "GIORNO": "Martedì",
+          "ORA_INIZIO": "18:00",
+          "ORA_FINE": "19:40"
+        },
+        {
+          "CLASSI": ["3ACS"],
+          "GIORNO": "Mercoledì",
+          "ORA_INIZIO": "18:50",
+          "ORA_FINE": "19:40",
+          "MATERIA": "Tecnologie Chimiche Industriali"
+        },
+        {
+          "CLASSI": ["5ACS"],
+          "GIORNO": "Mercoledì",
+          "ORA_INIZIO": "18:00",
+          "ORA_FINE": "18:50"
+        },
+        {
+          "CLASSI": ["3ACS"],
+          "GIORNO": "Venerdì",
+          "ORA_INIZIO": "20:50",
+          "ORA_FINE": "21:50",
+          "MATERIA": "Tecnologie Chimiche Industriali"
+        }
+      ]
+    },
+    {
       "id": "dipace",
       "cognome": "Dipace",
       "visibile": false,
